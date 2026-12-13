@@ -14,8 +14,7 @@ the joke, and it lands in one read.
 
 Rivals considered and dropped:
 - An elevator stopping at every floor for nobody, its confidence
-  respected - deadpan and specific, but longer and the image is
-  a familiar one.
+  respected - deadpan, but longer, and the image is familiar.
 - Arriving early, panicking, going home to wait, and overshooting
   - a clean mechanism, but a well-worn joke shape in this field.
 - Finding the keys already in hand and needing to sit with that -
